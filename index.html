@@ -1,0 +1,234 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover, viewport-fit=cover" />
+    <meta name="theme-color" content="#14161a" />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2314161a'/%3E%3Cpath d='M4 19a12 12 0 0 1 24 0M4 22h24v2H4z' fill='%23ffbc72'/%3E%3C/svg%3E">
+    <link rel="preload" as="image" href="/assets/polyhaven/cliff_side_diff_1k.jpg" />
+    <link rel="preload" as="image" href="/assets/polyhaven/rock_face_diff_1k.jpg" />
+    <link rel="preload" as="image" href="/assets/polyhaven/rectangular_facade_tiles_02_diff_1k.jpg" />
+    <title>余晖公路 · AFTERLIGHT</title>
+    <link rel="stylesheet" href="/style.css" />
+    <link rel="stylesheet" href="/title.css" />
+    <link rel="stylesheet" href="/hud.css" />
+  </head>
+  <body>
+    <div id="app"></div>
+
+    <!-- loading -->
+    <section id="loading" class="screen show">
+      <div class="load-box">
+        <div class="brand"><span class="cn">余晖公路</span><span class="en">AFTERLIGHT</span></div>
+        <div class="bar"><i id="loadBar"></i></div>
+        <div id="loadText" class="muted">铺路中…</div>
+      </div>
+    </section>
+
+    <!-- WebGL unavailable -->
+    <section id="nogl" class="screen">
+      <div class="panel narrow">
+        <h2 id="noglTitle">无法启动 3D</h2>
+        <p id="noglText">WebGL 不可用，请尝试：</p>
+        <ul>
+          <li>新版 Chrome / Edge / Safari</li>
+          <li>开启“硬件加速”</li>
+          <li>关闭其他页</li>
+        </ul>
+        <div class="row" style="margin-top:16px"><button class="btn primary" onclick="location.reload()">重载</button></div>
+      </div>
+    </section>
+
+    <!-- main menu -->
+    <section id="menu" class="screen">
+      <div class="menu-left">
+        <div class="brand big"><span class="cn">余晖公路</span><span class="en">AFTERLIGHT</span></div>
+        <div class="menu-buttons">
+          <button id="btnContinue" class="btn primary hidden" data-ic="play">继续<small id="continueInfo"></small></button>
+          <button id="btnStart" class="btn primary"><svg aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M2 22V2h2v20zM5 3h16v12H5zm0 0v4h4V3zm8 0v4h4V3zM9 7v4h4V7zm8 0v4h4V7zM5 11v4h4v-4zm8 0v4h4v-4z" fill-rule="evenodd"/></svg>开始比赛</button>
+          <button id="btnGarage" class="btn" data-ic="wrench">车库<span id="garageBadge" class="badge hidden"></span></button>
+          <button id="btnSettings" class="btn" data-ic="gear">设置</button>
+        </div>
+        <div class="start-point">
+          <label for="startSel" data-ic="pin">起点</label>
+          <select id="startSel"></select>
+        </div>
+        <details class="career">
+          <summary data-ic="trophy">生涯与任务</summary>
+          <div class="career-info">
+            <div class="menu-goals" id="menuGoals"></div>
+            <div class="menu-stats" id="menuStats"></div>
+          </div>
+        </details>
+      </div>
+      <div class="menu-corner">
+        <div class="wallet"><span class="gem">◆</span><b id="menuCurrency" class="num">0</b></div>
+        <div id="menuRating" class="menu-rating"></div>
+      </div>
+      <div class="bindings"><span><kbd>W</kbd><kbd>S</kbd>油门 / 刹车</span><span><kbd>A</kbd><kbd>D</kbd>转向</span><span><kbd>空格</kbd>手刹</span><span><kbd>Shift</kbd>氮气</span><span><kbd>R</kbd>脱困</span><span><kbd>Esc</kbd>暂停</span></div>
+      <button id="scenic" aria-pressed="false">切换视角</button>
+    </section>
+
+    <!-- HUD -->
+    <section id="hud" class="hidden">
+      <div id="hRace" class="hidden num">
+        <b id="hPlace"></b><small id="hField"></small>
+        <span id="hGate" data-ic="flag" aria-label="距淘汰点"><b id="hGateDist"></b> m</span>
+        <span id="hGap" class="hidden"></span>
+      </div>
+      <button id="btnPause" class="icon-btn" data-ic="pause" aria-label="暂停"></button>
+      <div class="hud-top">
+        <div id="hCallout" class="callout"></div>
+        <div id="hLock" class="hidden"></div>
+        <div id="hCurve" class="hidden"></div>
+        <div id="hHint" class="hidden"></div>
+        <div id="toasts" class="hidden"></div>
+        <div id="hBoss" class="boss-bar hidden">
+          <div class="boss-top"><span class="boss-tag">BOSS</span><b id="hBossName"></b><span id="hBossGap" class="num"></span></div>
+          <div class="boss-hp"><i id="hBossHp"></i></div>
+        </div>
+      </div>
+      <div id="hRecovery" class="recovery hidden">
+        <b id="hRecoveryLabel"></b><strong id="hRecoveryTime"></strong><i></i>
+      </div>
+      <div id="hResetShade"></div>
+      <div id="hWreck" class="wreck-banner hidden">
+        <small id="hWreckLocation"></small><b id="hWreckTitle"></b><span id="hWreckCause"></span>
+      </div>
+      <div id="hSkills" class="skillbar"></div>
+      <div id="hChoice" class="choice hidden"></div>
+      <div id="hThreat" class="threat"></div>
+      <div class="hud-bl">
+        <div class="speedo"><b id="hSpeed" class="num">0</b><span>km/h</span><span id="hStatus"></span></div>
+        <div class="meter" id="hDuraMeter"><label data-ic="dur">耐久</label><div class="mbar dura"><s id="hDuraGhost"></s><i id="hDura"></i></div><span id="hDuraNum" class="num">100</span><em id="hDmgPop" class="dmgpop num"></em></div>
+        <div class="meter"><label data-ic="nitro">氮气</label><div class="mbar nitro"><i id="hNitro"></i><div id="hPN" class="pn"><u></u><b></b></div></div><span id="hNitroTag"></span></div>
+      </div>
+      <canvas id="minimap" width="180" height="180"></canvas>
+    </section>
+
+    <!-- touch controls -->
+    <section id="touch" class="hidden">
+      <div id="tiltMeter" class="tilt-meter tilt-only" aria-hidden="true"><s></s><i></i></div>
+      <div class="t-left">
+        <button class="tbtn" data-t="left" aria-label="左转">◀</button>
+        <button class="tbtn" data-t="right" aria-label="右转">▶</button>
+      </div>
+      <div class="t-skills">
+        <button id="tMissile" class="tbtn skill hidden" data-t="fire" data-ic="missile" aria-label="导弹"><span id="tAmmo"></span></button>
+        <button id="tJump" class="tbtn skill hidden" data-t="jump" data-ic="jump" aria-label="跳跃"><span id="tJumpState"></span></button>
+      </div>
+      <div class="t-right">
+        <button class="tbtn small" data-t="nitro" data-ic="nitro">氮气</button>
+        <button class="tbtn small" data-t="handbrake" data-ic="hand">手刹</button>
+        <button class="tbtn" data-t="brake">刹车</button>
+        <button class="tbtn big" data-t="throttle">油门</button>
+      </div>
+      <div class="t-top">
+        <button class="tbtn tiny" data-t="rescue" data-ic="rescue">脱困</button>
+        <button class="tbtn tiny tilt-only" data-t="calib" data-ic="crosshair">校准</button>
+      </div>
+    </section>
+
+    <!-- pause -->
+    <section id="pause" class="screen dim">
+      <div class="panel">
+        <h2 data-ic="pause">暂停</h2>
+        <div id="pSummary" class="pause-summary num"></div>
+        <div id="pMissions" class="pause-missions"></div>
+        <div id="pSkills" class="pause-skills hidden"></div>
+        <div class="col-buttons">
+          <button id="pResume" class="btn primary" data-ic="play">继续</button>
+          <button id="pEnd" class="btn" data-ic="wrench">收车</button>
+          <div id="pEndNote" class="muted small"></div>
+          <button id="pRestart" class="btn" data-ic="redo">重开</button>
+          <button id="pSettings" class="btn" data-ic="gear">设置</button>
+          <button id="pMenu" class="btn ghost" data-ic="home">主菜单</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- settings -->
+    <section id="settings" class="screen dim">
+      <div class="panel">
+        <h2 data-ic="gear">设置</h2>
+        <div class="set-grid">
+          <label for="sMaster" data-ic="volume">音量</label><input id="sMaster" type="range" min="0" max="1" step="0.05" />
+          <label for="sMusic" data-ic="music">音乐</label><input id="sMusic" type="range" min="0" max="1" step="0.05" />
+          <label for="sSfx" data-ic="sfx">音效</label><input id="sSfx" type="range" min="0" max="1" step="0.05" />
+          <label for="sVoice" data-ic="mic">语音</label><input id="sVoice" type="range" min="0" max="1" step="0.05" />
+          <label for="sMute" data-ic="mute">静音</label><input id="sMute" type="checkbox" />
+          <label for="sQuality" data-ic="eye">画质</label>
+          <select id="sQuality">
+            <option value="auto">自动（保持最高画质）</option>
+            <option value="low">低</option>
+            <option value="medium">中</option>
+            <option value="high">高</option>
+          </select>
+          <label for="sMinimap" data-ic="map">小地图</label><input id="sMinimap" type="checkbox" />
+          <label for="sSteer" class="touch-only" data-ic="phone">转向</label>
+          <select id="sSteer" class="touch-only">
+            <option value="buttons">按键</option>
+            <option value="tilt">重力</option>
+          </select>
+          <label for="sTilt" class="touch-only" data-ic="tilt">灵敏度</label><input id="sTilt" class="touch-only" type="range" min="0" max="1" step="0.05" />
+          <label for="sAutoGas" class="touch-only" data-ic="pedal">自动油门</label><input id="sAutoGas" class="touch-only" type="checkbox" />
+          <label for="sFull" class="touch-only" data-ic="expand">全屏</label><input id="sFull" class="touch-only" type="checkbox" />
+          <label for="sHaptic" class="touch-only" data-ic="vibrate">振动</label><input id="sHaptic" class="touch-only" type="checkbox" />
+        </div>
+        <div class="muted small" id="sQualityNote"></div>
+        <div class="muted small"><a href="./assets/sfx/SOURCES.md" target="_blank" rel="noopener" style="color:inherit">音效来源 · CC0</a>　中文播报 · AI 合成</div>
+        <div class="col-buttons">
+          <button id="sBack" class="btn primary" data-ic="check">完成</button>
+          <button id="sReset" class="btn ghost danger" data-ic="trash">清档</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- results -->
+    <section id="results" class="screen dim">
+      <div class="panel wide">
+        <h2 id="rTitle">淘汰出局</h2>
+        <div id="rCause" class="muted"></div>
+        <div class="r-grid" id="rGrid"></div>
+        <div id="rIncome" class="r-income"></div>
+        <div id="rNotes" class="r-notes"></div>
+        <div class="row-buttons">
+          <button id="rGarage" class="btn">升级车辆</button>
+          <button id="rAgain" class="btn primary" data-ic="redo">再来</button>
+          <button id="rMenu" class="btn ghost" data-ic="home">主菜单</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- garage -->
+    <section id="garage" class="screen">
+      <div class="g-head">
+        <h2>车库</h2>
+        <div id="gRating" class="rating"></div>
+        <div class="wallet"><span class="gem">◆</span><b id="gCurrency" class="num">0</b></div>
+      </div>
+      <div class="g-tabs" role="tablist">
+        <button class="tab active" data-tab="up" data-ic="wrench">改装</button>
+        <button class="tab" data-tab="look" data-ic="palette">外观</button>
+      </div>
+      <div class="g-body" id="gBody"></div>
+      <div class="g-summary" id="gSummary"></div>
+      <div class="g-foot">
+        <button id="gBack" class="btn ghost" data-ic="home">返回</button>
+        <button id="gGo" class="btn primary" data-ic="flag">出发</button>
+      </div>
+    </section>
+
+    <div id="confirm" class="screen dim">
+      <div class="panel narrow">
+        <h3 id="cText"></h3>
+        <div class="row-buttons">
+          <button id="cNo" class="btn">取消</button>
+          <button id="cYes" class="btn danger">确定</button>
+        </div>
+      </div>
+    </div>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

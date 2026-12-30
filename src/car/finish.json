@@ -1,0 +1,21 @@
+{
+  "paint": {
+    "roughness": 0.32,
+    "metalness": 0.53,
+    "clearcoat": 1,
+    "clearcoatRoughness": 0.115
+  },
+  "glass": {
+    "ior": 1.51,
+    "roughness": 0.072,
+    "metalness": 0
+  },
+  "rim": {
+    "metalness": 0.94,
+    "roughness": 0.235
+  },
+  "tyre": {
+    "metalness": 0,
+    "roughness": 0.72
+  }
+}

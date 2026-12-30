@@ -1,0 +1,514 @@
+{
+  "sources": {
+    "sr-engines-v8f-2.wav": {
+      "game": "Stunt Rally 3",
+      "source": "https://raw.githubusercontent.com/stuntrally/stuntrally3/main/data/sounds/engines/v8f-2.wav",
+      "url": "https://raw.githubusercontent.com/stuntrally/stuntrally3/main/data/sounds/engines/v8f-2.wav",
+      "licenseFile": "https://raw.githubusercontent.com/stuntrally/stuntrally3/main/data/sounds/_sounds.txt",
+      "license": "CC-BY-4.0",
+      "author": "CryHam (2024), engine-sim",
+      "sha256": "56481ce622d596f0d58d8e5c112d3ea3cbb5e7b9ad8118a2108d60f676342bce"
+    },
+    "sr-engines-v8f-4.wav": {
+      "game": "Stunt Rally 3",
+      "source": "https://raw.githubusercontent.com/stuntrally/stuntrally3/main/data/sounds/engines/v8f-4.wav",
+      "url": "https://raw.githubusercontent.com/stuntrally/stuntrally3/main/data/sounds/engines/v8f-4.wav",
+      "licenseFile": "https://raw.githubusercontent.com/stuntrally/stuntrally3/main/data/sounds/_sounds.txt",
+      "license": "CC-BY-4.0",
+      "author": "CryHam (2024), engine-sim",
+      "sha256": "36fb269dea037554db5e37cb7affb511b476656d5f5656d19b09a3f2eb6f48a4"
+    },
+    "sr-engines-v8f-6.wav": {
+      "game": "Stunt Rally 3",
+      "source": "https://raw.githubusercontent.com/stuntrally/stuntrally3/main/data/sounds/engines/v8f-6.wav",
+      "url": "https://raw.githubusercontent.com/stuntrally/stuntrally3/main/data/sounds/engines/v8f-6.wav",
+      "licenseFile": "https://raw.githubusercontent.com/stuntrally/stuntrally3/main/data/sounds/_sounds.txt",
+      "license": "CC-BY-4.0",
+      "author": "CryHam (2024), engine-sim",
+      "sha256": "5874ae652bdfb31d0f920184490b17888d16f2ddf4abcdbb3892704b9eb186fc"
+    },
+    "stk-nitro.ogg": {
+      "game": "SuperTuxKart",
+      "source": "https://svn.code.sf.net/p/supertuxkart/code/stk-assets/sfx/nitro.ogg",
+      "url": "https://svn.code.sf.net/p/supertuxkart/code/stk-assets/sfx/nitro.ogg",
+      "licenseFile": "https://svn.code.sf.net/p/supertuxkart/code/stk-assets/sfx/licenses.txt",
+      "license": "CC0-1.0",
+      "author": "Nic3_one (2012), edited by Marianne \u201cAuria\u201d Gagnon (2015)",
+      "sha256": "96f7f6679ce0abf28aac27357f49189df4d525e73021a6836d53c8b3760ea59f"
+    },
+    "563488.mp3": {
+      "author": "magnuswaker",
+      "license": "CC0-1.0",
+      "source": "https://freesound.org/people/magnuswaker/sounds/563488/",
+      "url": "https://cdn.freesound.org/previews/563/563488_11537497-hq.mp3",
+      "sha256": "e62d4041e484c76e2ce2aebece0ea7f81679efa67446ca0ee7fd6c7845a0a5b5"
+    },
+    "178889.mp3": {
+      "author": "martian",
+      "license": "CC0-1.0",
+      "source": "https://freesound.org/people/martian/sounds/178889/",
+      "url": "https://cdn.freesound.org/previews/178/178889_84709-hq.mp3",
+      "sha256": "523ab49c1d4d92bddfca4e73ca4bd8d792d4d5bba4ee8591b1afc17bb62629a8"
+    },
+    "675277.mp3": {
+      "author": "craigsmith",
+      "license": "CC0-1.0",
+      "source": "https://freesound.org/people/craigsmith/sounds/675277/",
+      "url": "https://cdn.freesound.org/previews/675/675277_2524442-hq.mp3",
+      "sha256": "e1b7ae22f35eec44242234d0e75ea555792bf45679a1be3a1de21ad582f471a9"
+    },
+    "sr-crash-screech.wav": {
+      "game": "Stunt Rally 3",
+      "source": "https://raw.githubusercontent.com/stuntrally/stuntrally3/main/data/sounds/crash/screech.wav",
+      "url": "https://raw.githubusercontent.com/stuntrally/stuntrally3/main/data/sounds/crash/screech.wav",
+      "licenseFile": "https://raw.githubusercontent.com/stuntrally/stuntrally3/main/data/sounds/_crash.txt",
+      "license": "CC-BY-4.0",
+      "author": "Halleck (2011), edit by CryHam",
+      "sha256": "20dcd5cf1ebd82c54df641336f7082ff5199ee26a44b9af4003526ca696d7cf9"
+    },
+    "693388.mp3": {
+      "author": "derjuli",
+      "license": "CC0-1.0",
+      "source": "https://freesound.org/people/derjuli/sounds/693388/",
+      "url": "https://cdn.freesound.org/previews/693/693388_2573247-hq.mp3",
+      "sha256": "ee27fd661808f18ff11488de1884acd7cbddec349ffa6d863a1be698d2e7c2fa"
+    },
+    "sr-engines-gear_shift4b.wav": {
+      "game": "Stunt Rally 3",
+      "source": "https://raw.githubusercontent.com/stuntrally/stuntrally3/main/data/sounds/engines/gear_shift4b.wav",
+      "url": "https://raw.githubusercontent.com/stuntrally/stuntrally3/main/data/sounds/engines/gear_shift4b.wav",
+      "licenseFile": "https://raw.githubusercontent.com/stuntrally/stuntrally3/main/data/sounds/_sounds.txt",
+      "license": "CC-BY-4.0",
+      "author": "Halleck (2011), crash/04 edit by CryHam",
+      "sha256": "37239c9f6cfb6e7708e64a5196c43367142c400693f3fc704df7bd7a6d3bdcbe"
+    },
+    "impactGeneric_light_002.ogg": {
+      "author": "Kenney",
+      "license": "CC0-1.0",
+      "source": "https://kenney.nl/assets/impact-sounds",
+      "url": "https://raw.githubusercontent.com/Mcamento8/open-game-sfx-index/34bbe8b525b5ceff3804915ea745532af11f6055/audio/impact-sounds/impactGeneric_light_002.ogg",
+      "sha256": "d0bf60905b59ff630ffe01eb0edeeacd2504eaa8fb6523aeef7d2458b78264d3"
+    },
+    "explosionCrunch_000.ogg": {
+      "author": "Kenney",
+      "license": "CC0-1.0",
+      "source": "https://kenney.nl/assets/sci-fi-sounds",
+      "url": "https://raw.githubusercontent.com/Mcamento8/open-game-sfx-index/34bbe8b525b5ceff3804915ea745532af11f6055/audio/sci-fi-sounds/explosionCrunch_000.ogg",
+      "sha256": "4b597d658d0ae101f0a030fbeea5fc3a4292ab85f017470a8254a8e7959cbd69"
+    },
+    "sr-crash-05.wav": {
+      "game": "Stunt Rally 3",
+      "source": "https://raw.githubusercontent.com/stuntrally/stuntrally3/main/data/sounds/crash/05.wav",
+      "url": "https://raw.githubusercontent.com/stuntrally/stuntrally3/main/data/sounds/crash/05.wav",
+      "licenseFile": "https://raw.githubusercontent.com/stuntrally/stuntrally3/main/data/sounds/_crash.txt",
+      "license": "CC-BY-4.0",
+      "author": "Halleck (2011), crash edit by CryHam",
+      "sha256": "45fff4b41dace9a8c98a9d8419aea51b825d12d5a2f523da289e446f61175bdf"
+    },
+    "sr-crash-02.wav": {
+      "game": "Stunt Rally 3",
+      "source": "https://raw.githubusercontent.com/stuntrally/stuntrally3/main/data/sounds/crash/02.wav",
+      "url": "https://raw.githubusercontent.com/stuntrally/stuntrally3/main/data/sounds/crash/02.wav",
+      "licenseFile": "https://raw.githubusercontent.com/stuntrally/stuntrally3/main/data/sounds/_crash.txt",
+      "license": "CC-BY-4.0",
+      "author": "Halleck (2011), crash edit by CryHam",
+      "sha256": "02a9ee84d115cf063a1a1ad7ccad4c263c45571dd22be7255574d776f97f9d95"
+    },
+    "sr-crash-07.wav": {
+      "game": "Stunt Rally 3",
+      "source": "https://raw.githubusercontent.com/stuntrally/stuntrally3/main/data/sounds/crash/07.wav",
+      "url": "https://raw.githubusercontent.com/stuntrally/stuntrally3/main/data/sounds/crash/07.wav",
+      "licenseFile": "https://raw.githubusercontent.com/stuntrally/stuntrally3/main/data/sounds/_crash.txt",
+      "license": "CC-BY-4.0",
+      "author": "Halleck (2011), crash edit by CryHam",
+      "sha256": "0bdbe9441d4c63736969f3e63abf4ed835deec6297990db37f7177b0547020cc"
+    },
+    "sr-crash-08.wav": {
+      "game": "Stunt Rally 3",
+      "source": "https://raw.githubusercontent.com/stuntrally/stuntrally3/main/data/sounds/crash/08.wav",
+      "url": "https://raw.githubusercontent.com/stuntrally/stuntrally3/main/data/sounds/crash/08.wav",
+      "licenseFile": "https://raw.githubusercontent.com/stuntrally/stuntrally3/main/data/sounds/_crash.txt",
+      "license": "CC-BY-4.0",
+      "author": "Halleck (2011), crash edit by CryHam",
+      "sha256": "4cf450d279460b640afe000248a9ffbc16e2e91edf3ebb9b89fb22d750fef409"
+    },
+    "538687.mp3": {
+      "author": "colorsCrimsonTears",
+      "license": "CC0-1.0",
+      "source": "https://freesound.org/people/colorsCrimsonTears/sounds/538687/",
+      "url": "https://cdn.freesound.org/previews/538/538687_11785387-hq.mp3",
+      "sha256": "32a0e1761a828a6b51844bcca4359063b2e0618ab4b41bc36af248cbd46ccc70"
+    },
+    "impactPlate_heavy_002.ogg": {
+      "author": "Kenney",
+      "license": "CC0-1.0",
+      "source": "https://kenney.nl/assets/impact-sounds",
+      "url": "https://raw.githubusercontent.com/Mcamento8/open-game-sfx-index/34bbe8b525b5ceff3804915ea745532af11f6055/audio/impact-sounds/impactPlate_heavy_002.ogg",
+      "sha256": "b0cab75d1befa32b4cf215d8ee7e1c400a39182e8b105963b8e310f825b198a1"
+    },
+    "768532.mp3": {
+      "author": "miclonmalvado",
+      "license": "CC0-1.0",
+      "source": "https://freesound.org/people/miclonmalvado/sounds/768532/",
+      "url": "https://cdn.freesound.org/previews/768/768532_13094093-hq.mp3",
+      "sha256": "0a8cd7fc3aee29609e7dcd094ff68460645b45c831be8721c9dd685f6d41abc5"
+    },
+    "stk-car_revup.ogg": {
+      "game": "SuperTuxKart",
+      "source": "https://svn.code.sf.net/p/supertuxkart/code/stk-assets/sfx/car_revup.ogg",
+      "url": "https://svn.code.sf.net/p/supertuxkart/code/stk-assets/sfx/car_revup.ogg",
+      "licenseFile": "https://svn.code.sf.net/p/supertuxkart/code/stk-assets/sfx/licenses.txt",
+      "license": "CC-BY-3.0",
+      "author": "Mike Koenig (2009)",
+      "sha256": "a3c011ec1f6063d1b961763ec0028ce6c95d869b46d37d5d317961420edafd3c"
+    },
+    "60013.mp3": {
+      "author": "qubodup",
+      "license": "CC0-1.0",
+      "source": "https://freesound.org/people/qubodup/sounds/60013/",
+      "url": "https://cdn.freesound.org/previews/60/60013_71257-hq.mp3",
+      "sha256": "ebdb219e7f36f7e1aecdb045d6d8bdad059119af319863777c7302a69fa41a92"
+    },
+    "impactWood_heavy_001.ogg": {
+      "author": "Kenney",
+      "license": "CC0-1.0",
+      "source": "https://kenney.nl/assets/impact-sounds",
+      "url": "https://raw.githubusercontent.com/Mcamento8/open-game-sfx-index/34bbe8b525b5ceff3804915ea745532af11f6055/audio/impact-sounds/impactWood_heavy_001.ogg",
+      "sha256": "f1b07a53ac10c615fff9ba470511fdeb722b5902e1a8520759fc20ad6f546015"
+    },
+    "impactGlass_heavy_002.ogg": {
+      "author": "Kenney",
+      "license": "CC0-1.0",
+      "source": "https://kenney.nl/assets/impact-sounds",
+      "url": "https://raw.githubusercontent.com/Mcamento8/open-game-sfx-index/34bbe8b525b5ceff3804915ea745532af11f6055/audio/impact-sounds/impactGlass_heavy_002.ogg",
+      "sha256": "4978654ac840ad519692d5d5ba48a8101cabce13b9a577be73ad589185e5e9ed"
+    },
+    "567253.mp3": {
+      "author": "iwanPlays",
+      "license": "CC0-1.0",
+      "source": "https://freesound.org/people/iwanPlays/sounds/567253/",
+      "url": "https://cdn.freesound.org/previews/567/567253_7108319-hq.mp3",
+      "sha256": "f88ef75b2803607423596825d2646b66c2927092858e07975e18c8c99c7f33b4"
+    },
+    "explosionCrunch_003.ogg": {
+      "author": "Kenney",
+      "license": "CC0-1.0",
+      "source": "https://kenney.nl/assets/sci-fi-sounds",
+      "url": "https://raw.githubusercontent.com/Mcamento8/open-game-sfx-index/34bbe8b525b5ceff3804915ea745532af11f6055/audio/sci-fi-sounds/explosionCrunch_003.ogg",
+      "sha256": "8c7197bb3a1c504690319c3abe0e62a5423ee246dd70caab57963d0b7aa8144f"
+    },
+    "sr-crash-09.wav": {
+      "game": "Stunt Rally 3",
+      "source": "https://raw.githubusercontent.com/stuntrally/stuntrally3/main/data/sounds/crash/09.wav",
+      "url": "https://raw.githubusercontent.com/stuntrally/stuntrally3/main/data/sounds/crash/09.wav",
+      "licenseFile": "https://raw.githubusercontent.com/stuntrally/stuntrally3/main/data/sounds/_crash.txt",
+      "license": "CC-BY-4.0",
+      "author": "Halleck (2011), crash edit by CryHam",
+      "sha256": "dfdef4a6bfbb9421ea94f9e598d934b60f5a41f1f902fa94a1c110143d1b9061"
+    },
+    "sr-crash-04.wav": {
+      "game": "Stunt Rally 3",
+      "source": "https://raw.githubusercontent.com/stuntrally/stuntrally3/main/data/sounds/crash/04.wav",
+      "url": "https://raw.githubusercontent.com/stuntrally/stuntrally3/main/data/sounds/crash/04.wav",
+      "licenseFile": "https://raw.githubusercontent.com/stuntrally/stuntrally3/main/data/sounds/_crash.txt",
+      "license": "CC-BY-4.0",
+      "author": "Halleck (2011), crash edit by CryHam",
+      "sha256": "b402a2ec8754e0e4388b41266228c5fd4ca2547c00ec936d95528869c8b0bd3a"
+    },
+    "sr-crash-03.wav": {
+      "game": "Stunt Rally 3",
+      "source": "https://raw.githubusercontent.com/stuntrally/stuntrally3/main/data/sounds/crash/03.wav",
+      "url": "https://raw.githubusercontent.com/stuntrally/stuntrally3/main/data/sounds/crash/03.wav",
+      "licenseFile": "https://raw.githubusercontent.com/stuntrally/stuntrally3/main/data/sounds/_crash.txt",
+      "license": "CC-BY-4.0",
+      "author": "Halleck (2011), crash edit by CryHam",
+      "sha256": "8572fccd38a6e85d9496bea6b3801ffdc2dcd1200130510224ab3d7a6f920bb1"
+    },
+    "sr-crash-10.wav": {
+      "game": "Stunt Rally 3",
+      "source": "https://raw.githubusercontent.com/stuntrally/stuntrally3/main/data/sounds/crash/10.wav",
+      "url": "https://raw.githubusercontent.com/stuntrally/stuntrally3/main/data/sounds/crash/10.wav",
+      "licenseFile": "https://raw.githubusercontent.com/stuntrally/stuntrally3/main/data/sounds/_crash.txt",
+      "license": "CC-BY-4.0",
+      "author": "Halleck (2011), crash edit by CryHam",
+      "sha256": "5755b9ea9a8a4f453fd6a636dd03f9e1da52c87fe2e9c787eadf30f220abd29b"
+    },
+    "sr-crash-11.wav": {
+      "game": "Stunt Rally 3",
+      "source": "https://raw.githubusercontent.com/stuntrally/stuntrally3/main/data/sounds/crash/11.wav",
+      "url": "https://raw.githubusercontent.com/stuntrally/stuntrally3/main/data/sounds/crash/11.wav",
+      "licenseFile": "https://raw.githubusercontent.com/stuntrally/stuntrally3/main/data/sounds/_crash.txt",
+      "license": "CC-BY-4.0",
+      "author": "Halleck (2011), crash edit by CryHam",
+      "sha256": "744435fde1abd478f4c04e9b71f9ea85d4e09e7c9b0b413019aa623c263e155b"
+    },
+    "sr-crash-12.wav": {
+      "game": "Stunt Rally 3",
+      "source": "https://raw.githubusercontent.com/stuntrally/stuntrally3/main/data/sounds/crash/12.wav",
+      "url": "https://raw.githubusercontent.com/stuntrally/stuntrally3/main/data/sounds/crash/12.wav",
+      "licenseFile": "https://raw.githubusercontent.com/stuntrally/stuntrally3/main/data/sounds/_crash.txt",
+      "license": "CC-BY-4.0",
+      "author": "Halleck (2011), crash edit by CryHam",
+      "sha256": "02da93a27b2cf86a0648ad4b4b3a30bfe8bd070ecd7609345c178dbc2454fef9"
+    },
+    "forceField_001.ogg": {
+      "author": "Kenney",
+      "license": "CC0-1.0",
+      "source": "https://kenney.nl/assets/sci-fi-sounds",
+      "url": "https://raw.githubusercontent.com/Mcamento8/open-game-sfx-index/34bbe8b525b5ceff3804915ea745532af11f6055/audio/sci-fi-sounds/forceField_001.ogg",
+      "sha256": "5574e69dd04e5f59322c5ddffde5978f077b09170ae5e29cec0bd9901828cd90"
+    },
+    "sr-crash-01.wav": {
+      "game": "Stunt Rally 3",
+      "source": "https://raw.githubusercontent.com/stuntrally/stuntrally3/main/data/sounds/crash/01.wav",
+      "url": "https://raw.githubusercontent.com/stuntrally/stuntrally3/main/data/sounds/crash/01.wav",
+      "licenseFile": "https://raw.githubusercontent.com/stuntrally/stuntrally3/main/data/sounds/_crash.txt",
+      "license": "CC-BY-4.0",
+      "author": "Halleck (2011), crash edit by CryHam",
+      "sha256": "5af4b02582b6e45e4eddbc1df30aa80f23dcd9b3f002dde2c55abaa6c29781ba"
+    },
+    "sr-hit-terrain1.wav": {
+      "game": "Stunt Rally 3",
+      "source": "https://raw.githubusercontent.com/stuntrally/stuntrally3/main/data/sounds/hit/terrain1.wav",
+      "url": "https://raw.githubusercontent.com/stuntrally/stuntrally3/main/data/sounds/hit/terrain1.wav",
+      "licenseFile": "https://raw.githubusercontent.com/stuntrally/stuntrally3/main/data/sounds/_sounds.txt",
+      "license": "CC-BY-4.0",
+      "author": "Halleck (2011), edit by CryHam",
+      "sha256": "24d728dcb5166425fc77a637d3595173500f342921c1065cee9ce695563a28f9"
+    },
+    "209767.mp3": {
+      "author": "Johnnyfarmer",
+      "license": "CC0-1.0",
+      "source": "https://freesound.org/people/Johnnyfarmer/sounds/209767/",
+      "url": "https://cdn.freesound.org/previews/209/209767_2012390-hq.mp3",
+      "sha256": "190be3dcf4c6ce9fa7b4d83b2095e6d0ebf33091a0aaa1890fa2ed5821157950"
+    },
+    "error_003.ogg": {
+      "author": "Kenney",
+      "license": "CC0-1.0",
+      "source": "https://kenney.nl/assets/interface-sounds",
+      "url": "https://raw.githubusercontent.com/Mcamento8/open-game-sfx-index/34bbe8b525b5ceff3804915ea745532af11f6055/audio/interface-sounds/error_003.ogg",
+      "sha256": "885b28175c7b511118bcffab95675b48bbac9005cf6514656ebdad979276b3ab"
+    },
+    "tick_002.ogg": {
+      "author": "Kenney",
+      "license": "CC0-1.0",
+      "source": "https://kenney.nl/assets/interface-sounds",
+      "url": "https://raw.githubusercontent.com/Mcamento8/open-game-sfx-index/34bbe8b525b5ceff3804915ea745532af11f6055/audio/interface-sounds/tick_002.ogg",
+      "sha256": "869442f54214be902ec7437f79e400dc91c1bfd90d18a6dd2d5b7e41ffbf457b"
+    },
+    "glass_002.ogg": {
+      "author": "Kenney",
+      "license": "CC0-1.0",
+      "source": "https://kenney.nl/assets/interface-sounds",
+      "url": "https://raw.githubusercontent.com/Mcamento8/open-game-sfx-index/34bbe8b525b5ceff3804915ea745532af11f6055/audio/interface-sounds/glass_002.ogg",
+      "sha256": "08e972c73e53c91d6d310e107e80db60edce78ae47225889a028e628a6f3da49"
+    },
+    "error_005.ogg": {
+      "author": "Kenney",
+      "license": "CC0-1.0",
+      "source": "https://kenney.nl/assets/interface-sounds",
+      "url": "https://raw.githubusercontent.com/Mcamento8/open-game-sfx-index/34bbe8b525b5ceff3804915ea745532af11f6055/audio/interface-sounds/error_005.ogg",
+      "sha256": "3f75b11df5b06d68d2c25fbf0e9c9d9e7dd9250562a4007ee34856b8a309a2ae"
+    },
+    "twoTone2.ogg": {
+      "author": "Kenney",
+      "license": "CC0-1.0",
+      "source": "https://kenney.nl/assets/digital-audio",
+      "url": "https://raw.githubusercontent.com/Mcamento8/open-game-sfx-index/34bbe8b525b5ceff3804915ea745532af11f6055/audio/digital-audio/twoTone2.ogg",
+      "sha256": "e8e4a2d9faa4344f4722de9ef81103290858bbcd80f1dc686879128cae52e9f0"
+    },
+    "confirmation_001.ogg": {
+      "author": "Kenney",
+      "license": "CC0-1.0",
+      "source": "https://kenney.nl/assets/interface-sounds",
+      "url": "https://raw.githubusercontent.com/Mcamento8/open-game-sfx-index/34bbe8b525b5ceff3804915ea745532af11f6055/audio/interface-sounds/confirmation_001.ogg",
+      "sha256": "063564703b6094d70718a3e787a55cc9141611e4ecd6b6637f8828f79b4a8c3a"
+    },
+    "confirmation_003.ogg": {
+      "author": "Kenney",
+      "license": "CC0-1.0",
+      "source": "https://kenney.nl/assets/interface-sounds",
+      "url": "https://raw.githubusercontent.com/Mcamento8/open-game-sfx-index/34bbe8b525b5ceff3804915ea745532af11f6055/audio/interface-sounds/confirmation_003.ogg",
+      "sha256": "3091bf0be0497f825769ee0733ca7bdc3bcd59bd6c6e8f2ba8f93d580ff38022"
+    },
+    "powerUp7.ogg": {
+      "author": "Kenney",
+      "license": "CC0-1.0",
+      "source": "https://kenney.nl/assets/digital-audio",
+      "url": "https://raw.githubusercontent.com/Mcamento8/open-game-sfx-index/34bbe8b525b5ceff3804915ea745532af11f6055/audio/digital-audio/powerUp7.ogg",
+      "sha256": "9048d651b51f528099c384566b0d4c6c597bee8b56c48f3adab7a901feba0fa5"
+    },
+    "highUp.ogg": {
+      "author": "Kenney",
+      "license": "CC0-1.0",
+      "source": "https://kenney.nl/assets/digital-audio",
+      "url": "https://raw.githubusercontent.com/Mcamento8/open-game-sfx-index/34bbe8b525b5ceff3804915ea745532af11f6055/audio/digital-audio/highUp.ogg",
+      "sha256": "cbc1c3c7ccf5d7903818144a4c3f5b2ed2385095792f29d8d7c76360ba4fa559"
+    },
+    "powerUp1.ogg": {
+      "author": "Kenney",
+      "license": "CC0-1.0",
+      "source": "https://kenney.nl/assets/digital-audio",
+      "url": "https://raw.githubusercontent.com/Mcamento8/open-game-sfx-index/34bbe8b525b5ceff3804915ea745532af11f6055/audio/digital-audio/powerUp1.ogg",
+      "sha256": "8c361b624b560c0bc30ea3063b71212bc30caebf425c9df2481c13b25561485c"
+    },
+    "powerUp11.ogg": {
+      "author": "Kenney",
+      "license": "CC0-1.0",
+      "source": "https://kenney.nl/assets/digital-audio",
+      "url": "https://raw.githubusercontent.com/Mcamento8/open-game-sfx-index/34bbe8b525b5ceff3804915ea745532af11f6055/audio/digital-audio/powerUp11.ogg",
+      "sha256": "d673bfcd3aee32202908708fdadb3ad3033f65162c6dbae4615e181e19eee0d3"
+    }
+  },
+  "clips": {
+    "idle": [
+      "sr-engines-v8f-2.wav"
+    ],
+    "engineMid": [
+      "sr-engines-v8f-4.wav"
+    ],
+    "engine": [
+      "sr-engines-v8f-6.wav"
+    ],
+    "turbo": [
+      "stk-nitro.ogg"
+    ],
+    "wind": [
+      "563488.mp3"
+    ],
+    "tyre": [
+      "178889.mp3"
+    ],
+    "gravel": [
+      "675277.mp3"
+    ],
+    "scrape": [
+      "sr-crash-screech.wav"
+    ],
+    "nitro": [
+      "stk-nitro.ogg"
+    ],
+    "coast": [
+      "693388.mp3"
+    ],
+    "shift": [
+      "sr-engines-gear_shift4b.wav",
+      "stk-nitro.ogg"
+    ],
+    "pop": [
+      "explosionCrunch_000.ogg",
+      "impactGeneric_light_002.ogg"
+    ],
+    "impact": [
+      "sr-crash-02.wav",
+      "sr-crash-05.wav",
+      "sr-crash-07.wav"
+    ],
+    "crunch": [
+      "sr-crash-07.wav",
+      "sr-crash-08.wav"
+    ],
+    "passby": [
+      "538687.mp3"
+    ],
+    "ramp": [
+      "768532.mp3",
+      "impactPlate_heavy_002.ogg"
+    ],
+    "ignite": [
+      "stk-car_revup.ogg",
+      "stk-nitro.ogg"
+    ],
+    "whoosh": [
+      "60013.mp3"
+    ],
+    "smash": [
+      "567253.mp3",
+      "impactGlass_heavy_002.ogg",
+      "impactWood_heavy_001.ogg"
+    ],
+    "explode": [
+      "explosionCrunch_000.ogg",
+      "explosionCrunch_003.ogg",
+      "impactPlate_heavy_002.ogg"
+    ],
+    "bosshit": [
+      "sr-crash-04.wav",
+      "sr-crash-09.wav"
+    ],
+    "bump": [
+      "sr-crash-03.wav"
+    ],
+    "railHit": [
+      "sr-crash-02.wav",
+      "sr-crash-10.wav"
+    ],
+    "wreck": [
+      "sr-crash-07.wav",
+      "sr-crash-08.wav",
+      "sr-crash-11.wav"
+    ],
+    "rebound": [
+      "sr-crash-12.wav"
+    ],
+    "pad": [
+      "stk-car_revup.ogg",
+      "stk-nitro.ogg"
+    ],
+    "shock": [
+      "768532.mp3",
+      "explosionCrunch_000.ogg",
+      "forceField_001.ogg"
+    ],
+    "land": [
+      "sr-crash-01.wav",
+      "sr-crash-04.wav",
+      "sr-engines-gear_shift4b.wav",
+      "sr-hit-terrain1.wav"
+    ],
+    "takeoff": [
+      "768532.mp3"
+    ],
+    "swoosh": [
+      "209767.mp3"
+    ],
+    "alarm": [
+      "error_003.ogg"
+    ],
+    "ui": [
+      "glass_002.ogg",
+      "tick_002.ogg"
+    ],
+    "deny": [
+      "error_005.ogg"
+    ],
+    "warn": [
+      "twoTone2.ogg"
+    ],
+    "reward": [
+      "confirmation_001.ogg"
+    ],
+    "pickup": [
+      "confirmation_003.ogg",
+      "glass_002.ogg"
+    ],
+    "combo": [
+      "powerUp7.ogg"
+    ],
+    "drift": [
+      "highUp.ogg"
+    ],
+    "burst": [
+      "sr-crash-04.wav",
+      "stk-car_revup.ogg",
+      "stk-nitro.ogg"
+    ],
+    "discover": [
+      "powerUp1.ogg"
+    ],
+    "hoop": [
+      "powerUp11.ogg"
+    ]
+  }
+}

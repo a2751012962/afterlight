@@ -1,0 +1,94 @@
+# Afterlight · Sound effects
+
+Source licenses and credits are listed per sample. Changes for Afterlight include trimming, pitch and level adjustments, filtering, looping and layering. The separate speech bank is excluded.
+
+- [178889.mp3](https://freesound.org/people/martian/sounds/178889/) · martian · [CC0-1.0](https://creativecommons.org/publicdomain/zero/1.0/)
+- [209767.mp3](https://freesound.org/people/Johnnyfarmer/sounds/209767/) · Johnnyfarmer · [CC0-1.0](https://creativecommons.org/publicdomain/zero/1.0/)
+- [538687.mp3](https://freesound.org/people/colorsCrimsonTears/sounds/538687/) · colorsCrimsonTears · [CC0-1.0](https://creativecommons.org/publicdomain/zero/1.0/)
+- [563488.mp3](https://freesound.org/people/magnuswaker/sounds/563488/) · magnuswaker · [CC0-1.0](https://creativecommons.org/publicdomain/zero/1.0/)
+- [567253.mp3](https://freesound.org/people/iwanPlays/sounds/567253/) · iwanPlays · [CC0-1.0](https://creativecommons.org/publicdomain/zero/1.0/)
+- [60013.mp3](https://freesound.org/people/qubodup/sounds/60013/) · qubodup · [CC0-1.0](https://creativecommons.org/publicdomain/zero/1.0/)
+- [675277.mp3](https://freesound.org/people/craigsmith/sounds/675277/) · craigsmith · [CC0-1.0](https://creativecommons.org/publicdomain/zero/1.0/)
+- [693388.mp3](https://freesound.org/people/derjuli/sounds/693388/) · derjuli · [CC0-1.0](https://creativecommons.org/publicdomain/zero/1.0/)
+- [768532.mp3](https://freesound.org/people/miclonmalvado/sounds/768532/) · miclonmalvado · [CC0-1.0](https://creativecommons.org/publicdomain/zero/1.0/)
+- [confirmation_001.ogg](https://kenney.nl/assets/interface-sounds) · Kenney · [CC0-1.0](https://creativecommons.org/publicdomain/zero/1.0/)
+- [confirmation_003.ogg](https://kenney.nl/assets/interface-sounds) · Kenney · [CC0-1.0](https://creativecommons.org/publicdomain/zero/1.0/)
+- [error_003.ogg](https://kenney.nl/assets/interface-sounds) · Kenney · [CC0-1.0](https://creativecommons.org/publicdomain/zero/1.0/)
+- [error_005.ogg](https://kenney.nl/assets/interface-sounds) · Kenney · [CC0-1.0](https://creativecommons.org/publicdomain/zero/1.0/)
+- [explosionCrunch_000.ogg](https://kenney.nl/assets/sci-fi-sounds) · Kenney · [CC0-1.0](https://creativecommons.org/publicdomain/zero/1.0/)
+- [explosionCrunch_003.ogg](https://kenney.nl/assets/sci-fi-sounds) · Kenney · [CC0-1.0](https://creativecommons.org/publicdomain/zero/1.0/)
+- [forceField_001.ogg](https://kenney.nl/assets/sci-fi-sounds) · Kenney · [CC0-1.0](https://creativecommons.org/publicdomain/zero/1.0/)
+- [glass_002.ogg](https://kenney.nl/assets/interface-sounds) · Kenney · [CC0-1.0](https://creativecommons.org/publicdomain/zero/1.0/)
+- [highUp.ogg](https://kenney.nl/assets/digital-audio) · Kenney · [CC0-1.0](https://creativecommons.org/publicdomain/zero/1.0/)
+- [impactGeneric_light_002.ogg](https://kenney.nl/assets/impact-sounds) · Kenney · [CC0-1.0](https://creativecommons.org/publicdomain/zero/1.0/)
+- [impactGlass_heavy_002.ogg](https://kenney.nl/assets/impact-sounds) · Kenney · [CC0-1.0](https://creativecommons.org/publicdomain/zero/1.0/)
+- [impactPlate_heavy_002.ogg](https://kenney.nl/assets/impact-sounds) · Kenney · [CC0-1.0](https://creativecommons.org/publicdomain/zero/1.0/)
+- [impactWood_heavy_001.ogg](https://kenney.nl/assets/impact-sounds) · Kenney · [CC0-1.0](https://creativecommons.org/publicdomain/zero/1.0/)
+- [powerUp1.ogg](https://kenney.nl/assets/digital-audio) · Kenney · [CC0-1.0](https://creativecommons.org/publicdomain/zero/1.0/)
+- [powerUp11.ogg](https://kenney.nl/assets/digital-audio) · Kenney · [CC0-1.0](https://creativecommons.org/publicdomain/zero/1.0/)
+- [powerUp7.ogg](https://kenney.nl/assets/digital-audio) · Kenney · [CC0-1.0](https://creativecommons.org/publicdomain/zero/1.0/)
+- [sr-crash-01.wav](https://raw.githubusercontent.com/stuntrally/stuntrally3/main/data/sounds/crash/01.wav) · Halleck (2011), crash edit by CryHam · [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/) · [Stunt Rally 3 credits](https://raw.githubusercontent.com/stuntrally/stuntrally3/main/data/sounds/_crash.txt)
+- [sr-crash-02.wav](https://raw.githubusercontent.com/stuntrally/stuntrally3/main/data/sounds/crash/02.wav) · Halleck (2011), crash edit by CryHam · [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/) · [Stunt Rally 3 credits](https://raw.githubusercontent.com/stuntrally/stuntrally3/main/data/sounds/_crash.txt)
+- [sr-crash-03.wav](https://raw.githubusercontent.com/stuntrally/stuntrally3/main/data/sounds/crash/03.wav) · Halleck (2011), crash edit by CryHam · [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/) · [Stunt Rally 3 credits](https://raw.githubusercontent.com/stuntrally/stuntrally3/main/data/sounds/_crash.txt)
+- [sr-crash-04.wav](https://raw.githubusercontent.com/stuntrally/stuntrally3/main/data/sounds/crash/04.wav) · Halleck (2011), crash edit by CryHam · [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/) · [Stunt Rally 3 credits](https://raw.githubusercontent.com/stuntrally/stuntrally3/main/data/sounds/_crash.txt)
+- [sr-crash-05.wav](https://raw.githubusercontent.com/stuntrally/stuntrally3/main/data/sounds/crash/05.wav) · Halleck (2011), crash edit by CryHam · [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/) · [Stunt Rally 3 credits](https://raw.githubusercontent.com/stuntrally/stuntrally3/main/data/sounds/_crash.txt)
+- [sr-crash-07.wav](https://raw.githubusercontent.com/stuntrally/stuntrally3/main/data/sounds/crash/07.wav) · Halleck (2011), crash edit by CryHam · [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/) · [Stunt Rally 3 credits](https://raw.githubusercontent.com/stuntrally/stuntrally3/main/data/sounds/_crash.txt)
+- [sr-crash-08.wav](https://raw.githubusercontent.com/stuntrally/stuntrally3/main/data/sounds/crash/08.wav) · Halleck (2011), crash edit by CryHam · [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/) · [Stunt Rally 3 credits](https://raw.githubusercontent.com/stuntrally/stuntrally3/main/data/sounds/_crash.txt)
+- [sr-crash-09.wav](https://raw.githubusercontent.com/stuntrally/stuntrally3/main/data/sounds/crash/09.wav) · Halleck (2011), crash edit by CryHam · [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/) · [Stunt Rally 3 credits](https://raw.githubusercontent.com/stuntrally/stuntrally3/main/data/sounds/_crash.txt)
+- [sr-crash-10.wav](https://raw.githubusercontent.com/stuntrally/stuntrally3/main/data/sounds/crash/10.wav) · Halleck (2011), crash edit by CryHam · [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/) · [Stunt Rally 3 credits](https://raw.githubusercontent.com/stuntrally/stuntrally3/main/data/sounds/_crash.txt)
+- [sr-crash-11.wav](https://raw.githubusercontent.com/stuntrally/stuntrally3/main/data/sounds/crash/11.wav) · Halleck (2011), crash edit by CryHam · [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/) · [Stunt Rally 3 credits](https://raw.githubusercontent.com/stuntrally/stuntrally3/main/data/sounds/_crash.txt)
+- [sr-crash-12.wav](https://raw.githubusercontent.com/stuntrally/stuntrally3/main/data/sounds/crash/12.wav) · Halleck (2011), crash edit by CryHam · [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/) · [Stunt Rally 3 credits](https://raw.githubusercontent.com/stuntrally/stuntrally3/main/data/sounds/_crash.txt)
+- [sr-crash-screech.wav](https://raw.githubusercontent.com/stuntrally/stuntrally3/main/data/sounds/crash/screech.wav) · Halleck (2011), edit by CryHam · [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/) · [Stunt Rally 3 credits](https://raw.githubusercontent.com/stuntrally/stuntrally3/main/data/sounds/_crash.txt)
+- [sr-engines-gear_shift4b.wav](https://raw.githubusercontent.com/stuntrally/stuntrally3/main/data/sounds/engines/gear_shift4b.wav) · Halleck (2011), crash/04 edit by CryHam · [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/) · [Stunt Rally 3 credits](https://raw.githubusercontent.com/stuntrally/stuntrally3/main/data/sounds/_sounds.txt)
+- [sr-engines-v8f-2.wav](https://raw.githubusercontent.com/stuntrally/stuntrally3/main/data/sounds/engines/v8f-2.wav) · CryHam (2024), engine-sim · [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/) · [Stunt Rally 3 credits](https://raw.githubusercontent.com/stuntrally/stuntrally3/main/data/sounds/_sounds.txt)
+- [sr-engines-v8f-4.wav](https://raw.githubusercontent.com/stuntrally/stuntrally3/main/data/sounds/engines/v8f-4.wav) · CryHam (2024), engine-sim · [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/) · [Stunt Rally 3 credits](https://raw.githubusercontent.com/stuntrally/stuntrally3/main/data/sounds/_sounds.txt)
+- [sr-engines-v8f-6.wav](https://raw.githubusercontent.com/stuntrally/stuntrally3/main/data/sounds/engines/v8f-6.wav) · CryHam (2024), engine-sim · [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/) · [Stunt Rally 3 credits](https://raw.githubusercontent.com/stuntrally/stuntrally3/main/data/sounds/_sounds.txt)
+- [sr-hit-terrain1.wav](https://raw.githubusercontent.com/stuntrally/stuntrally3/main/data/sounds/hit/terrain1.wav) · Halleck (2011), edit by CryHam · [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/) · [Stunt Rally 3 credits](https://raw.githubusercontent.com/stuntrally/stuntrally3/main/data/sounds/_sounds.txt)
+- [stk-car_revup.ogg](https://svn.code.sf.net/p/supertuxkart/code/stk-assets/sfx/car_revup.ogg) · Mike Koenig (2009) · [CC-BY-3.0](https://creativecommons.org/licenses/by/3.0/) · [SuperTuxKart credits](https://svn.code.sf.net/p/supertuxkart/code/stk-assets/sfx/licenses.txt)
+- [stk-nitro.ogg](https://svn.code.sf.net/p/supertuxkart/code/stk-assets/sfx/nitro.ogg) · Nic3_one (2012), edited by Marianne “Auria” Gagnon (2015) · [CC0-1.0](https://creativecommons.org/publicdomain/zero/1.0/) · [SuperTuxKart credits](https://svn.code.sf.net/p/supertuxkart/code/stk-assets/sfx/licenses.txt)
+- [tick_002.ogg](https://kenney.nl/assets/interface-sounds) · Kenney · [CC0-1.0](https://creativecommons.org/publicdomain/zero/1.0/)
+- [twoTone2.ogg](https://kenney.nl/assets/digital-audio) · Kenney · [CC0-1.0](https://creativecommons.org/publicdomain/zero/1.0/)
+
+## Cue sheet
+
+- idle — sr-engines-v8f-2.wav
+- engineMid — sr-engines-v8f-4.wav
+- engine — sr-engines-v8f-6.wav
+- turbo — stk-nitro.ogg
+- wind — 563488.mp3
+- tyre — 178889.mp3
+- gravel — 675277.mp3
+- scrape — sr-crash-screech.wav
+- nitro — stk-nitro.ogg
+- coast — 693388.mp3
+- shift — sr-engines-gear_shift4b.wav, stk-nitro.ogg
+- pop — explosionCrunch_000.ogg, impactGeneric_light_002.ogg
+- impact — sr-crash-02.wav, sr-crash-05.wav, sr-crash-07.wav
+- crunch — sr-crash-07.wav, sr-crash-08.wav
+- passby — 538687.mp3
+- ramp — 768532.mp3, impactPlate_heavy_002.ogg
+- ignite — stk-car_revup.ogg, stk-nitro.ogg
+- whoosh — 60013.mp3
+- smash — 567253.mp3, impactGlass_heavy_002.ogg, impactWood_heavy_001.ogg
+- explode — explosionCrunch_000.ogg, explosionCrunch_003.ogg, impactPlate_heavy_002.ogg
+- bosshit — sr-crash-04.wav, sr-crash-09.wav
+- bump — sr-crash-03.wav
+- railHit — sr-crash-02.wav, sr-crash-10.wav
+- wreck — sr-crash-07.wav, sr-crash-08.wav, sr-crash-11.wav
+- rebound — sr-crash-12.wav
+- pad — stk-car_revup.ogg, stk-nitro.ogg
+- shock — 768532.mp3, explosionCrunch_000.ogg, forceField_001.ogg
+- land — sr-crash-01.wav, sr-crash-04.wav, sr-engines-gear_shift4b.wav, sr-hit-terrain1.wav
+- takeoff — 768532.mp3
+- swoosh — 209767.mp3
+- alarm — error_003.ogg
+- ui — glass_002.ogg, tick_002.ogg
+- deny — error_005.ogg
+- warn — twoTone2.ogg
+- reward — confirmation_001.ogg
+- pickup — confirmation_003.ogg, glass_002.ogg
+- combo — powerUp7.ogg
+- drift — highUp.ogg
+- burst — sr-crash-04.wav, stk-car_revup.ogg, stk-nitro.ogg
+- discover — powerUp1.ogg
+- hoop — powerUp11.ogg
