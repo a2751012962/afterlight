@@ -18,6 +18,7 @@ import { CameraRig } from './game/camera.js';
 import { RoadGame } from './engine.js';
 import { Input } from './input.js';
 import { AudioSys } from './audio/audio.js';
+import { PRIZE } from './game/prizes.js';
 import { Progress, PAINTS, RIMS } from './game/progression.js';
 import { runXp, TIERS, NODES, KEYS } from './game/tree.js';
 import { fxChips, keyChips, icon, hydrateIcons } from './ui/icons.js';
@@ -474,6 +475,7 @@ function showResults() {
   if (r.dist > prevBest && prevBest > 0) notes.push(`<span class="new">${icon('trophy')}新纪录 +${((r.dist - prevBest) / 1000).toFixed(2)} km</span>`);
   else if (prevBest > r.dist) notes.push(`${icon('trophy')}差 ${((prevBest - r.dist) / 1000).toFixed(2)} km`);
   for (const u of unlocked) notes.push(`<span class="new">${icon('unlock')}${u.name}</span>`);
+  if (r.prizes.length) notes.push(`${icon('gift')}BOSS 奖品 · ${r.prizes.map((id) => PRIZE[id]?.name).filter(Boolean).join('、')}`);
   const d = progress.data;  // next goal: cheapest upgrade
   // (the next upgrade gets its own progress bar under the income breakdown)
   const best = progress.cheapest(), nextLook = [...PAINTS, ...RIMS].find((it) => !progress.isUnlocked(it));
