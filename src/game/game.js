@@ -16,6 +16,7 @@ import { Missions } from './missions.js';
 import { SpeedTraps, TRAP_STARS } from './speedtraps.js';
 import { Destructibles, DTYPES } from './destructibles.js';
 import { Boss, BOSS_HL, BOSS_HW } from './boss.js';
+import { rollPrize } from './prizes.js';
 import { airWall, containWreck, railLimit } from '../world/roadside.js';
 import { beginFall, recoverySpot } from './recovery.js';
 import { Race } from './race.js';
@@ -204,7 +205,7 @@ export class Game {
       seed: this.net.seed, startZ, z: startZ, maxZ: startZ, dist: 0, earned: 0, score: 0, chain: 0, bestChain: 0, bestMult: 1, nearMisses: 0, drifts: 0,
       durability: this.stats.durability, nitro: this.stats.nitroCap * 0.3, shield: false, magnetT: 0, ghostT: 0, collected: [], time: 0, rescues: 0,
       causes: { rail: 0, traffic: 0, obstacle: 0, boss: 0, explosion: 0, rival: 0 }, smashed: 0, takedowns: 0, bossKills: 0, nextBoss: 0, biomesSeen: [biomeAt(startZ)],
-      lateral: 0, psi: 0, routeId: 0, distCredit: 0, cleanDist: 0, raceNum: 1, raceWins: 0, raceOut: 0, skills: {},
+      lateral: 0, psi: 0, routeId: 0, distCredit: 0, cleanDist: 0, raceNum: 1, raceWins: 0, raceOut: 0, skills: {}, prizes: [],
     };
     this._setup(r, true); this.missions.start(null); this.skills.reset({}); this._applySkillStats();
     r.durability = this.stats.durability; if (this.stats.perks && this.stats.perks.fulltank) r.nitro = this.stats.nitroCap;
@@ -273,6 +274,7 @@ export class Game {
     r.biomesSeen = Array.isArray(saved.biomesSeen) ? saved.biomesSeen : [biomeAt(saved.z)]; r.durability = clamp(saved.durability, 1, this.stats.durability);
     r.nitro = clamp(saved.nitro || 0, 0, this.stats.nitroCap); r.chain = 0; r.raceNum = saved.raceNum || 1; r.raceWins = saved.raceWins || 0;
     r.raceOut = saved.raceOut || 0; r.skills = saved.skills || {}; r.xp = saved.xp || 0; r.xpNeed = saved.xpNeed || 40;
+    r.prizes = Array.isArray(saved.prizes) ? saved.prizes : [];
     this._setup(r, false); this.missions.start(saved.missions); this.skills.reset(r.skills); this._applySkillStats();
     r.durability = clamp(r.durability, 1, this.stats.durability); r.nitro = clamp(r.nitro, 0, this.stats.nitroCap); this.race.begin(this, r.raceNum, true);
   }
@@ -1360,6 +1362,11 @@ export class Game {
     }
     for (const c of b.m.cargo) c.visible = false;
     this.flashT = 0.35; this.flashLight.position.set(b.x, b.y + 4, b.zw); this.feedback.boss = 1;
+    this._bossPrize(b.level);
+  }
+  _bossPrize(level) {  // one random prize per boss; the HUD spins the card before it shows what was won
+    const r = this.run, prize = rollPrize(this, r.prizes[r.prizes.length - 1]);
+    r.prizes.push(prize.id); this.feedback.prize = { prize, text: prize.give(this, level) };
   }
   // one place for every crash: sparks thrown away from the contact, flying debris, a bloom of light,
   // a red vignette, a camera/FOV punch and, on the hardest hits, a few frames of hit-stop
@@ -1695,6 +1702,7 @@ export class Game {
         missions: this.missions.state(), missionsDone: r.missionsDone || 0, income: r.income || {}, time: r.time, rescues: r.rescues, causes: r.causes,
         biomesSeen: r.biomesSeen, routeId: (safe?.route ?? this.route).id, distCredit: r.distCredit, cleanDist: 0, smashed: r.smashed, bossKills: r.bossKills, nextBoss: r.nextBoss,
         raceNum: this.race.num || r.raceNum || 1, raceWins: r.raceWins || 0, raceOut: r.raceOut || 0, skills: this.skills.levels(), xp: r.xp || 0, xpNeed: r.xpNeed || 40,
+        prizes: r.prizes,
       };
     }
     this.progress.save();
