@@ -1,4 +1,8 @@
 // Driving readouts, warnings and route map.
+import { PRIZES } from '../game/prizes.js';
+import { icon } from './icons.js';
+
+const PRIZE_SPIN = 1.1, PRIZE_HOLD = 3.4;  // seconds the boss prize card spins, then stays
 // These labels have no event handlers. A fresh wrapper restarts the CSS animation
 // without a synchronous layout read. Keep child nodes referenced by the HUD.
 function replay(el) {
@@ -29,6 +33,7 @@ export class Hud {
     this.cache.clear();
     this.mapT = this.toastT = this.calloutT = this.ghostHold = 0;
     this.ghost = this.bossHp = undefined;
+    this.prize = null;
     this.el.hCallout.className = 'callout';
   }
   callout(text) {
@@ -45,6 +50,16 @@ export class Hud {
     this.toastKind = kind;
     this._text('toasts', text + (value && kind === 'info' ? ' · ' + value : ''));
     this._toggle('toasts','bad',kind === 'bad');
+  }
+  _prizeCard(dt, fb, audio) {  // boss prize: names flick past, slow down and stop on the one that was won
+    if (fb.prize) { this.prize = { ...fb.prize, t: matchMedia('(prefers-reduced-motion: reduce)').matches ? PRIZE_SPIN : 0 }; fb.prize = null; }
+    const p = this.prize; if (p && (p.t += dt) > PRIZE_SPIN + PRIZE_HOLD) this.prize = null;
+    this._toggle('hPrize', 'hidden', !this.prize); if (!this.prize) return;
+    const won = p.t >= PRIZE_SPIN, k = 1 - p.t / PRIZE_SPIN, face = won ? p.prize : PRIZES[Math.floor(14 * (1 - k * k)) % PRIZES.length];
+    if (won && !p.landed) { p.landed = true; audio.blip('reward', 1); }
+    this._text('hPrizeName', face.name); this._text('hPrizeText', won ? p.text : '抽奖中…');
+    if (this._html('hPrizeIcon', icon(face.icon))) this.el.hPrize.style.setProperty('--c', face.css);
+    this._toggle('hPrize', 'won', won);
   }
   update(dt, h, game, settings) {
     if (!h) return;
@@ -116,6 +131,7 @@ export class Hud {
     const fb = game.feedback || {};
     if (fb.raceBanner) { this.toast(fb.raceBanner.text); fb.raceBanner = null; }
     if (fb.boss) { fb.boss = 0; this.toast('熔炉已击破'); }
+    this._prizeCard(warning ? 0 : dt, fb, game.audio);  // hidden during a recovery, so it waits
     const th = fb.threat;
     const side = th?.t > 0 ? (th.side < 0 ? 'l' : th.side > 0 ? 'r' : 'b') : '';
     if (side) th.t -= dt;
