@@ -2,7 +2,7 @@
 
 在浏览器里玩的 3D 街机赛车游戏：地中海落日下的海岸公路，有分岔路、车流、对手、漂移、氮气、跳台和车库升级。用 Three.js 和 Phaser 制作。
 
-**[点这里直接玩](https://quick-sequoia-8ql1kj6.tmp.now)**
+**[点这里直接玩](https://yuhui-afterlight.vercel.app)**
 
 ## 操作
 
